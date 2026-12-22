@@ -65,7 +65,7 @@ J’aide les **agences web** et les **startups** à absorber leurs pics de charg
 
 * **TicketManager, billetterie de Tomodachi Crew** ([voir l'application](https://tomodachi.yonlidev.com)) : commandes avec preuve de paiement Mobile Money, billets à QR code signé, transfert de billet et contrôle des entrées par caméra. NestJS, Prisma, PostgreSQL, Next.js.
 * **TheBusApp** : application de mobilité urbaine conçue pour fonctionner sans connexion. Flutter, cartes hors ligne MBTiles.
-* **Hypertech Plus SaaS v3** : migration d'une plateforme de gestion vers une architecture multi-entreprise. Outil développé à la demande d'entreprises partenaires d'Hypertech Plus et mis à leur disposition pour des tests.
+* **Hypertech Plus SaaS v3** : migration d'une plateforme de gestion vers une architecture multi-entreprise. Outil utilisé au quotidien en interne (messagerie, suivi des tâches), avec environ 20 comptes créés. Développé à la demande d'entreprises partenaires d'Hypertech Plus et mis à leur disposition pour des tests.
 * **Artisaline** : plateforme e-commerce pour l'artisanat ouest-africain. Express, Prisma, PostgreSQL.
 
 ---
