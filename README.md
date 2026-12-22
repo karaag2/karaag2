@@ -56,8 +56,8 @@ J’aide les **agences web** et les **startups** à absorber leurs pics de charg
 | :--- | :--- | :--- |
 | [**Rodo Upscale**](https://github.com/karaag2/rodo-upscale) · [télécharger](https://github.com/karaag2/rodo-upscale/releases/latest) | Application Windows qui agrandit des dossiers d'images hors ligne, avec installeur construit et testé en CI | Tauri 2, Rust, TypeScript |
 | [**Les Fabricants de Joie du Niger**](https://github.com/karaag2/site_web_des_fj_niger) · [voir le site](https://fj-niger.vercel.app) | Site d'ONG : accueil narratif animé, blog et espace d'administration | Next.js 16, React 19, Prisma, Better Auth |
-| [**Boba Express Niamey**](https://github.com/karaag2/boba_express) · [voir le site](https://bobaexpress-niamey.vercel.app) | Carte en ligne, personnalisation des boissons et commande envoyée sur WhatsApp | Next.js 16, TypeScript, Tailwind CSS 4 |
-| [**DevFest Niamey 2026**](https://github.com/karaag2/devfest-niamey-2026) · [voir le site](https://devfest-yeah.vercel.app) | Page d'événement sans framework, pensée pour un réseau lent | HTML, CSS, JavaScript |
+| [**Boba Express Niamey**](https://github.com/karaag2/boba_express) · [voir la démo](https://bobaexpress-niamey.vercel.app) | Maquette réalisée pour une proposition client : carte en ligne, personnalisation des boissons et commande envoyée sur WhatsApp | Next.js 16, TypeScript, Tailwind CSS 4 |
+| [**DevFest Niamey 2026**](https://github.com/karaag2/devfest-niamey-2026) · [voir l'aperçu](https://devfest-yeah.vercel.app) | Version de travail, pas encore publiée : page d'événement sans framework, pensée pour un réseau lent | HTML, CSS, JavaScript |
 | [**Doctor Blythe**](https://github.com/karaag2/doctor_blythe_web_app) · [voir la démo](https://karaag2.github.io/doctor_blythe_web_app/) | Démonstration d'interface de prise de rendez-vous médicaux, données fictives | React 19, Vite, Tailwind CSS 4 |
 | [**Hypertransfert**](https://github.com/karaag2/hypertransfert) | Envoi d'un fichier vers un téléphone par QR code, sur le réseau local | Next.js 16, Node.js |
 
@@ -65,7 +65,7 @@ J’aide les **agences web** et les **startups** à absorber leurs pics de charg
 
 * **TicketManager, billetterie de Tomodachi Crew** ([voir l'application](https://tomodachi.yonlidev.com)) : commandes avec preuve de paiement Mobile Money, billets à QR code signé, transfert de billet et contrôle des entrées par caméra. NestJS, Prisma, PostgreSQL, Next.js.
 * **TheBusApp** : application de mobilité urbaine conçue pour fonctionner sans connexion. Flutter, cartes hors ligne MBTiles.
-* **Hypertech Plus SaaS v3** : migration d'une plateforme de gestion vers une architecture multi-entreprise. Nombre d'entreprises clientes : [à confirmer].
+* **Hypertech Plus SaaS v3** : migration d'une plateforme de gestion vers une architecture multi-entreprise. Outil développé à la demande d'entreprises partenaires d'Hypertech Plus et mis à leur disposition pour des tests.
 * **Artisaline** : plateforme e-commerce pour l'artisanat ouest-africain. Express, Prisma, PostgreSQL.
 
 ---
