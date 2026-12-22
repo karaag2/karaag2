@@ -7,7 +7,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Amos_Yonli-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amos-issa-yonli-953826298/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-yonlidev.com-black?style=flat-square&logo=vercel&logoColor=white)](https://yonlidev.com)
 [![GitHub](https://img.shields.io/badge/GitHub-karaag2-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/karaag2)
-[![Email](https://img.shields.io/badge/Email-amosissa6%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:amosissa6@gmail.com)
+[![Email](https://img.shields.io/badge/Email-amos%40yonlidev.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:amos@yonlidev.com)
 [![Timezone](https://img.shields.io/badge/Timezone-UTC%2B1_(France%2FEurope)-10B981?style=flat-square&logo=clock&logoColor=white)](#)
 
 <p align="center">
@@ -84,7 +84,7 @@ J’aide les **agences web** et les **startups** à absorber leurs pics de charg
 Vous avez un pic de production à absorber ou un MVP à sortir sans retard ?
 
 * 🌐 **Portfolio en ligne** : [yonlidev.com](https://yonlidev.com)
-* 📧 **Email direct** : [amosissa6@gmail.com](mailto:amosissa6@gmail.com) / [karaag2.contact@gmail.com](mailto:karaag2.contact@gmail.com)
+* 📧 **Email direct** : [amos@yonlidev.com](mailto:amos@yonlidev.com)
 * 💼 **LinkedIn** : [linkedin.com/in/amos-issa-yonli-953826298](https://www.linkedin.com/in/amos-issa-yonli-953826298/)
 * 🕒 **Disponibilité** : Immédiate · Fuseau horaire UTC+1 (France / Europe)
 
